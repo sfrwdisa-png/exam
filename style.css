@@ -14,7 +14,7 @@ body {
 .main {
     background-color: #1b3764;
     padding: 25px 5% 50px;
-    border: 4px solid #a34cf5;
+    
 }
 
 .navbar {
@@ -102,7 +102,7 @@ button:active {
 .hero {
     display: flex;
     align-items: center;
-    border: 3px solid #536b8b;
+    
     padding: 12px;
     min-height: 390px;
 }
