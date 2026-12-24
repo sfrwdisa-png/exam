@@ -330,3 +330,39 @@ button {
     font-size: 10px;
     margin-top: 5px;
 }
+
+.trusted {
+    padding: 65px 8%;
+}
+
+.trusted-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center;
+}
+
+.trusted-card {
+    width: 25%;
+}
+
+.trusted-card img {
+    width: 160px;
+    height: 125px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+.trusted-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.trusted-card p {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.7;
+}
+.section-title h2{
+    font-size: 38px;
+}
