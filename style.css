@@ -366,3 +366,53 @@ button {
 .section-title h2{
     font-size: 38px;
 }
+.book-banner {
+    background-color: #1b3764;
+    padding: 40px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.banner-content {
+    width: 440px;
+    height: 300px;
+}
+
+.banner-content h2 {
+    color: white;
+    font-size: 30px;
+}
+
+.banner-line {
+    width: 60px;
+    height: 3px;
+    background-color: #ffca42;
+    margin: 15px 0;
+    border-radius: 20px;
+}
+
+.banner-content p {
+    color: #c5cbd4;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.banner-content a {
+    color: white;
+    border: 1px solid #ffca42;
+    display: inline-block;
+    padding: 18px 46px;
+    font-size: 15px;
+}
+
+.banner-image {
+    width: 50%;
+}
+
+.banner-image img {
+    width: 400px;
+    height: 300px;
+}
