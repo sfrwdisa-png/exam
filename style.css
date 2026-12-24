@@ -32,3 +32,39 @@ button {
     cursor: pointer;
     border: none;
 }
+.header {
+    background-color: #1b3764;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 7%;
+}
+
+.logo img {
+    width: 100px;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.navigation a {
+    color: white;
+    font-size: 13px;
+}
+.navigation .n1:hover {
+    color: #ffca42;
+}
+.navigation .n1:first-child {
+    color: #ffca42;
+}
+
+.header-button a {
+    background-color: #ffca42;
+    color: #1b3764;
+    padding: 12px 25px;
+    font-size: 13px;
+    display: block;
+}
