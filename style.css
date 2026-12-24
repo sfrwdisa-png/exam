@@ -68,3 +68,67 @@ button {
     font-size: 13px;
     display: block;
 }
+.hero {
+    background-color: #1b3764;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 10%;
+    gap: 50px;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-small {
+    color: #ffca42;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: #c5cbd4;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.yellow-button {
+    display: inline-block;
+    background-color: #ffca42;
+    color: #1b3764;
+    padding: 13px 25px;
+    font-size: 13px;
+}
+
+.hero-info {
+    display: flex;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.hero-info h4 {
+    color: white;
+    margin-bottom: 7px;
+}
+
+.hero-info p {
+    color: #c5cbd4;
+    font-size: 12px;
+}
+
+.hero-image {
+    width: 40%;
+}
+
+.hero-image img {
+    width: 100%;
+}
