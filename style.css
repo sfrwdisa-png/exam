@@ -39,9 +39,13 @@ button {
     justify-content: space-between;
     padding: 20px 7%;
 }
-
+.logo{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
 .logo img {
-    width: 100px;
+    width: 100%;
 }
 
 .navigation {
